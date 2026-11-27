@@ -231,7 +231,7 @@ body:not(.gates-open) .page { visibility: hidden; }
     inset 0 0 0 6px rgba(201, 162, 39, 0.85);
   padding: 22px 18px 20px;
 }
-.invite-card { padding: 28px 16px 0; margin-top: 8px; overflow: hidden; }
+.invite-card { padding: 18px 16px 0; margin-top: 6px; overflow: hidden; }
 
 .corner {
   position: absolute;
@@ -262,7 +262,7 @@ body:not(.gates-open) .page { visibility: hidden; }
   display: flex;
   justify-content: center;
   gap: 8px;
-  margin: 4px 0 8px;
+  margin: 2px 0 4px;
 }
 .pearl {
   width: 8px;
@@ -274,9 +274,9 @@ body:not(.gates-open) .page { visibility: hidden; }
 
 .hero { padding: 0 0 8px; }
 .fan {
-  width: min(280px, 86%);
+  width: min(200px, 68%);
   height: auto;
-  margin: 4px auto 2px;
+  margin: 0 auto;
 }
 .kicker {
   font-family: var(--display);
@@ -284,15 +284,15 @@ body:not(.gates-open) .page { visibility: hidden; }
   letter-spacing: 0.32em;
   text-transform: uppercase;
   color: var(--gold-3);
-  margin: 8px 0 12px;
+  margin: 4px 0 6px;
   font-weight: 500;
   text-align: center;
 }
 .names {
   font-family: var(--deco);
   font-weight: 400;
-  font-size: clamp(2.6rem, 13vw, 4.1rem);
-  line-height: 0.98;
+  font-size: clamp(2.15rem, 11vw, 3.4rem);
+  line-height: 0.96;
   margin: 0;
   letter-spacing: 0.04em;
   text-align: center;
@@ -319,12 +319,16 @@ html[lang="ky"] .names { font-family: var(--serif); font-weight: 500; letter-spa
   filter: none;
 }
 .couple {
-  width: min(240px, 78%);
-  margin: 10px auto 4px;
+  display: block;
+  width: min(200px, 64%);
+  max-height: 42vh;
+  margin: 2px auto 0;
   height: auto;
+  object-fit: contain;
+  object-position: center bottom;
 }
 .hero-date {
-  margin: 8px 0 0;
+  margin: 4px 0 0;
   font-family: var(--display);
   font-size: 12px;
   letter-spacing: 0.16em;
@@ -334,7 +338,7 @@ html[lang="ky"] .names { font-family: var(--serif); font-weight: 500; letter-spa
   text-align: center;
 }
 .hero-place {
-  margin: 8px 0 12px;
+  margin: 4px 0 8px;
   color: var(--ink-soft);
   font-size: 14px;
   letter-spacing: 0.08em;
@@ -342,7 +346,7 @@ html[lang="ky"] .names { font-family: var(--serif); font-weight: 500; letter-spa
 }
 .skyline {
   width: calc(100% + 32px);
-  margin: 8px -16px 0;
+  margin: 2px -16px 0;
   height: auto;
   display: block;
 }
