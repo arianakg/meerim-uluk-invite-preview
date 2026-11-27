@@ -7,13 +7,14 @@
   <title>Превью: Meerim &amp; Uluk — wedding invitation</title>
   <meta name="description" content="Приглашение на свадьбу Мээрим и Улука. 25 декабря 2026, Lamirage, Rolling Meadows.">
   <meta name="robots" content="noindex, nofollow">
-  <meta name="theme-color" content="#0a0a0c">
+  <meta name="theme-color" content="#070708">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/fonts.css">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <div class="preview-banner" data-i18n="previewBanner">Превью · Preview — дизайн ещё в работе, это не финальная версия</div>
+
   <div class="topbar">
     <button type="button" class="icon-btn" id="music-btn" aria-pressed="false" aria-label="Music">
       <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -29,34 +30,43 @@
     </div>
   </div>
 
+  <canvas id="glitter" aria-hidden="true"></canvas>
   <audio id="bg-music" src="assets/music.mp3" loop preload="metadata"></audio>
+
+  <div id="gate-screen" class="gate-screen" aria-hidden="false">
+    <div class="gate-world">
+      <div class="gate gate-left"><img src="assets/svg/gate-left.svg" alt=""></div>
+      <div class="gate gate-right"><img src="assets/svg/gate-right.svg" alt=""></div>
+    </div>
+    <div class="gate-mono">M&amp;U</div>
+    <div class="gate-cta">
+      <p class="kicker" data-i18n="gateKicker">25 декабря 2026</p>
+      <button type="button" class="open-btn" id="open-gates" data-i18n="openBtn">Открыть</button>
+    </div>
+  </div>
 
   <main class="page">
     <header class="hero">
-      <div class="hero-frame">
-        <svg class="fan" viewBox="0 0 160 54" aria-hidden="true">
-          <g fill="none" stroke="currentColor" stroke-width="1">
-            <path d="M80 52 L12 18"/>
-            <path d="M80 52 L28 10"/>
-            <path d="M80 52 L46 6"/>
-            <path d="M80 52 L64 4"/>
-            <path d="M80 52 L80 3"/>
-            <path d="M80 52 L96 4"/>
-            <path d="M80 52 L114 6"/>
-            <path d="M80 52 L132 10"/>
-            <path d="M80 52 L148 18"/>
-            <path d="M16 20 Q80 -8 144 20" />
-          </g>
-        </svg>
-        <div class="monogram">M&amp;U</div>
+      <div class="invite-card">
+        
+        <span class="step step-tl"></span><span class="step step-tr"></span><span class="step step-bl"></span><span class="step step-br"></span>
+        <span class="corner corner-tl"></span><span class="corner corner-tr"></span><span class="corner corner-bl"></span><span class="corner corner-br"></span>
+        <div class="pearls" aria-hidden="true">
+          <span class="pearl"></span><span class="pearl"></span><span class="pearl"></span>
+          <span class="pearl"></span><span class="pearl"></span><span class="pearl"></span>
+          <span class="pearl"></span>
+        </div>
+        <img class="fan" src="assets/svg/fan.svg" alt="">
         <p class="kicker" data-i18n="kicker">Приглашение на свадьбу</p>
         <h1 class="names">
           <span class="name" data-i18n="name1">Мээрим</span>
           <span class="amp">&amp;</span>
           <span class="name" data-i18n="name2">Улук</span>
         </h1>
+        <img class="couple" src="assets/svg/couple.svg" alt="">
         <p class="hero-date" data-i18n="heroDate">Пятница, 25 декабря 2026 · 18:00</p>
         <p class="hero-place" data-i18n="heroPlace">Lamirage · Rolling Meadows</p>
+        <img class="skyline" src="assets/svg/skyline.svg" alt="">
       </div>
       <div class="scroll-hint"><span data-i18n="scroll">Листайте вниз</span><span>↓</span></div>
     </header>
@@ -75,11 +85,16 @@
 
     <section id="countdown" aria-labelledby="cd-title">
       <h2 id="cd-title" class="section-title" data-i18n="cdTitle">До торжества</h2>
-      <div class="countdown" id="countdown-grid">
-        <div class="cd-cell"><span class="cd-num" id="cd-days">0</span><span class="cd-label" data-i18n="days">дней</span></div>
-        <div class="cd-cell"><span class="cd-num" id="cd-hours">0</span><span class="cd-label" data-i18n="hours">часов</span></div>
-        <div class="cd-cell"><span class="cd-num" id="cd-mins">0</span><span class="cd-label" data-i18n="mins">минут</span></div>
-        <div class="cd-cell"><span class="cd-num" id="cd-secs">0</span><span class="cd-label" data-i18n="secs">секунд</span></div>
+      <div class="invite-card">
+        
+        <span class="step step-tl"></span><span class="step step-tr"></span><span class="step step-bl"></span><span class="step step-br"></span>
+        <span class="corner corner-tl"></span><span class="corner corner-tr"></span><span class="corner corner-bl"></span><span class="corner corner-br"></span>
+        <div class="countdown" id="countdown-grid">
+          <div class="cd-cell"><span class="cd-num" id="cd-days">0</span><span class="cd-label" data-i18n="days">дней</span></div>
+          <div class="cd-cell"><span class="cd-num" id="cd-hours">0</span><span class="cd-label" data-i18n="hours">часов</span></div>
+          <div class="cd-cell"><span class="cd-num" id="cd-mins">0</span><span class="cd-label" data-i18n="mins">минут</span></div>
+          <div class="cd-cell"><span class="cd-num" id="cd-secs">0</span><span class="cd-label" data-i18n="secs">секунд</span></div>
+        </div>
       </div>
     </section>
 
@@ -87,11 +102,17 @@
       <h2 id="details-title" class="section-title" data-i18n="detailsTitle">Когда и где</h2>
       <div class="details">
         <article class="detail-card">
+          
+        <span class="step step-tl"></span><span class="step step-tr"></span><span class="step step-bl"></span><span class="step step-br"></span>
+        <span class="corner corner-tl"></span><span class="corner corner-tr"></span><span class="corner corner-bl"></span><span class="corner corner-br"></span>
           <h3 data-i18n="whenLabel">Дата и время</h3>
           <p data-i18n="whenText">Пятница, 25 декабря 2026 года<br>Начало в 18:00 (Чикаго, CT)</p>
           <a class="ghost" id="cal-link" href="#" data-i18n="addCalendar">Добавить в календарь</a>
         </article>
         <article class="detail-card">
+          
+        <span class="step step-tl"></span><span class="step step-tr"></span><span class="step step-bl"></span><span class="step step-br"></span>
+        <span class="corner corner-tl"></span><span class="corner corner-tr"></span><span class="corner corner-bl"></span><span class="corner corner-br"></span>
           <h3 data-i18n="whereLabel">Место</h3>
           <p data-i18n="whereText">Lamirage<br>3223 W Algonquin Rd<br>Rolling Meadows, IL 60008</p>
           <a class="map-btn" id="map-link" href="https://maps.google.com/?q=3223+W+Algonquin+Rd,+Rolling+Meadows,+IL+60008" target="_blank" rel="noopener" data-i18n="openMap">Открыть карту</a>
@@ -102,6 +123,9 @@
     <section id="program" aria-labelledby="program-title">
       <h2 id="program-title" class="section-title" data-i18n="programTitle">Программа вечера</h2>
       <ol class="program card">
+        
+        <span class="step step-tl"></span><span class="step step-tr"></span><span class="step step-bl"></span><span class="step step-br"></span>
+        <span class="corner corner-tl"></span><span class="corner corner-tr"></span><span class="corner corner-bl"></span><span class="corner corner-br"></span>
         <li><time>18:00</time><div><strong data-i18n="p1t">Встреча гостей</strong><span data-i18n="p1d">Начало торжества</span></div></li>
         <li><time>18:30</time><div><strong data-i18n="p2t">Выход молодых</strong><span data-i18n="p2d">Поздравления и фото</span></div></li>
         <li><time>19:00</time><div><strong data-i18n="p3t">Ужин</strong><span data-i18n="p3d">Праздничный дасторкон</span></div></li>
@@ -112,6 +136,9 @@
     <section id="dress" aria-labelledby="dress-title">
       <h2 id="dress-title" class="section-title" data-i18n="dressTitle">Дресс-код</h2>
       <div class="card dress">
+        
+        <span class="step step-tl"></span><span class="step step-tr"></span><span class="step step-bl"></span><span class="step step-br"></span>
+        <span class="corner corner-tl"></span><span class="corner corner-tr"></span><span class="corner corner-bl"></span><span class="corner corner-br"></span>
         <div class="swatches" aria-hidden="true">
           <span class="swatch" style="background:#0a0a0c"></span>
           <span class="swatch" style="background:#d4af37"></span>
@@ -128,6 +155,9 @@
       <p class="lead" data-i18n="rsvpLead">Ответ сохранится на этом устройстве. Затем одним нажатием отправите его в WhatsApp.</p>
 
       <form id="rsvp-form" class="card" novalidate>
+        
+        <span class="step step-tl"></span><span class="step step-tr"></span><span class="step step-bl"></span><span class="step step-br"></span>
+        <span class="corner corner-tl"></span><span class="corner corner-tr"></span><span class="corner corner-bl"></span><span class="corner corner-br"></span>
         <label class="field">
           <span class="field-label" data-i18n="nameLabel">Ваше имя</span>
           <input type="text" name="name" required maxlength="80" autocomplete="name" data-i18n-placeholder="namePh" placeholder="Имя и фамилия">
@@ -163,6 +193,9 @@
       </form>
 
       <div class="success card" id="rsvp-success">
+        
+        <span class="step step-tl"></span><span class="step step-tr"></span><span class="step step-bl"></span><span class="step step-br"></span>
+        <span class="corner corner-tl"></span><span class="corner corner-tr"></span><span class="corner corner-bl"></span><span class="corner corner-br"></span>
         <h3 data-i18n="thanksTitle">Рахмат! Спасибо!</h3>
         <p data-i18n="thanksText">Ответ сохранён. Нажмите кнопку, чтобы отправить его в WhatsApp.</p>
         <div class="share-row">
@@ -172,6 +205,9 @@
       </div>
 
       <details class="host-panel card">
+        
+        <span class="step step-tl"></span><span class="step step-tr"></span><span class="step step-bl"></span><span class="step step-br"></span>
+        <span class="corner corner-tl"></span><span class="corner corner-tr"></span><span class="corner corner-bl"></span><span class="corner corner-br"></span>
         <summary data-i18n="hostSummary">Для организатора (демо на этом телефоне)</summary>
         <p class="empty" id="rsvp-empty" data-i18n="hostEmpty">Пока нет ответов. Заполните форму выше — они появятся здесь.</p>
         <ul id="rsvp-list"></ul>
@@ -181,8 +217,11 @@
     <section id="qr" aria-labelledby="qr-title">
       <h2 id="qr-title" class="section-title" data-i18n="qrTitle">QR-код приглашения</h2>
       <div class="qr-wrap card">
+        
+        <span class="step step-tl"></span><span class="step step-tr"></span><span class="step step-bl"></span><span class="step step-br"></span>
+        <span class="corner corner-tl"></span><span class="corner corner-tr"></span><span class="corner corner-bl"></span><span class="corner corner-br"></span>
         <div id="qr-box"></div>
-        <p class="qr-note" data-i18n="qrNote">Пока страница открыта с компьютера, код ведёт на локальный файл. После публикации здесь будет ссылка для гостей.</p>
+        <p class="qr-note" data-i18n="qrNote">Пока это превью. После утверждения дизайна здесь будет ссылка для гостей.</p>
       </div>
     </section>
 

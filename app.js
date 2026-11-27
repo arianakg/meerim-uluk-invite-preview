@@ -14,6 +14,8 @@
   const I18N = {
     ru: {
       previewBanner: "Превью · Preview — дизайн ещё в работе, это не финальная версия",
+      openBtn: "Открыть",
+      gateKicker: "25 декабря 2026",
       kicker: "Приглашение на свадьбу",
       name1: "Мээрим", name2: "Улук",
       heroDate: "Пятница, 25 декабря 2026 · 18:00",
@@ -57,7 +59,7 @@
       hostSummary: "Для организатора (демо на этом телефоне)",
       hostEmpty: "Пока нет ответов. Заполните форму выше — они появятся здесь.",
       qrTitle: "QR-код приглашения",
-      qrNote: "Пока страница открыта с компьютера, код ведёт на локальный файл. После публикации здесь будет ссылка для гостей.",
+      qrNote: "Пока это превью. После утверждения дизайна здесь будет ссылка для гостей.",
       footer: "Электронное приглашение",
       musicOn: "Выключить музыку",
       musicOff: "Включить музыку",
@@ -73,6 +75,8 @@
     },
     en: {
       previewBanner: "Preview — the design is still a draft, not the final version",
+      openBtn: "Open",
+      gateKicker: "December 25, 2026",
       kicker: "The wedding celebration",
       name1: "Meerim", name2: "Uluk",
       heroDate: "Friday, December 25, 2026 · 6:00 PM",
@@ -116,7 +120,7 @@
       hostSummary: "For the host (demo on this phone)",
       hostEmpty: "No replies yet. Submit the form above and they will appear here.",
       qrTitle: "Invitation QR code",
-      qrNote: "Opened as a local file, this code points to that file. After the page is published, it will hold the guest link.",
+      qrNote: "This is a preview. After the design is approved, this will hold the guest link.",
       footer: "A digital invitation",
       musicOn: "Mute music",
       musicOff: "Play music",
@@ -132,6 +136,8 @@
     },
     kg: {
       previewBanner: "Алдын ала көрүү · Preview — дизайн дагы бүтө элек",
+      openBtn: "Ачуу",
+      gateKicker: "25-декабрь 2026",
       kicker: "Тойго чакыруу",
       name1: "Мээрим", name2: "Улук",
       heroDate: "Жума, 25-декабрь 2026 · 18:00",
@@ -175,7 +181,7 @@
       hostSummary: "Уюштуруучу үчүн (ушул телефондогу демо)",
       hostEmpty: "Азырынча жооп жок. Форманы толтурсаңыз, алар ушул жерде көрүнөт.",
       qrTitle: "Чакыруунун QR-коду",
-      qrNote: "Компьютерден ачылганда код жергиликтүү файлга багыттайт. Сайтка чыккандан кийин бул жерде коноктор үчүн шилтеме болот.",
+      qrNote: "Бул алдын ала көрүү. Дизайн бекигенден кийин бул жерде коноктор үчүн шилтеме болот.",
       footer: "Электрондук чакыруу",
       musicOn: "Музыканы өчүрүү",
       musicOff: "Музыканы күйгүзүү",
@@ -395,4 +401,69 @@
   applyLang();
   renderHost();
   drawQr();
+
+  // --- Glitter particles ---
+  (function glitter() {
+    const c = document.getElementById("glitter");
+    if (!c || !c.getContext) return;
+    const ctx = c.getContext("2d");
+    const dots = [];
+    function resize() {
+      c.width = window.innerWidth;
+      c.height = window.innerHeight;
+    }
+    resize();
+    window.addEventListener("resize", resize);
+    for (let i = 0; i < 80; i++) {
+      dots.push({
+        x: Math.random() * c.width,
+        y: Math.random() * c.height,
+        r: Math.random() * 1.7 + 0.3,
+        v: Math.random() * 0.4 + 0.05,
+        a: Math.random() * Math.PI * 2,
+        da: Math.random() * 0.04 + 0.01
+      });
+    }
+    function tick() {
+      ctx.clearRect(0, 0, c.width, c.height);
+      for (const d of dots) {
+        d.y += d.v;
+        d.x += Math.sin(d.a) * 0.15;
+        if (d.y > c.height) { d.y = -2; d.x = Math.random() * c.width; }
+        d.a += d.da;
+        ctx.globalAlpha = 0.25 + 0.75 * (0.5 + 0.5 * Math.sin(d.a * 3));
+        ctx.fillStyle = "#e8c96a";
+        ctx.beginPath();
+        ctx.arc(d.x, d.y, d.r, 0, Math.PI * 2);
+        ctx.fill();
+      }
+      requestAnimationFrame(tick);
+    }
+    tick();
+  })();
+
+  // --- Wrought-iron gates ---
+  (function gates() {
+    const btn = document.getElementById("open-gates");
+    const screen = document.getElementById("gate-screen");
+    if (!btn || !screen) return;
+    function openGates() {
+      if (document.body.classList.contains("gates-open")) return;
+      document.body.classList.add("gates-open");
+      const audio = document.getElementById("bg-music");
+      if (audio && audio.paused) {
+        audio.volume = 0.42;
+        audio.play().catch(function () {});
+      }
+      setTimeout(function () {
+        document.body.classList.add("gates-gone");
+        screen.setAttribute("aria-hidden", "true");
+      }, 2000);
+    }
+    btn.addEventListener("click", openGates);
+    screen.addEventListener("click", function (e) {
+      if (e.target.closest(".lang-switch, .icon-btn, .preview-banner, .topbar")) return;
+      if (!document.body.classList.contains("gates-open")) openGates();
+    });
+  })();
 })();

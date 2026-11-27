@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 280" fill="none">
+  <defs>
+    <linearGradient id="gSil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff6d6"/>
+      <stop offset="0.4" stop-color="#e4c56a"/>
+      <stop offset="1" stop-color="#8a6a1e"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#gSil)">
+    <!-- MAN, facing right, tuxedo -->
+    <!-- head profile -->
+    <path d="M108 28
+      c8-14 28-16 36 2
+      c2 4 1 7-1 9
+      c4 1 6 4 5 8
+      c-1 3-4 5-7 5
+      l-2 4 c2 2 2 5 0 7
+      c-6 2-12 1-16-2
+      c-8-2-14-10-14-20
+      c0-5 2-9 3-13z"/>
+    <!-- slick hair cap -->
+    <path d="M114 30 c6-16 28-18 36-2 c-10-8-24-8-34 0 c-2 0-3 1-2 2z"/>
+    <!-- neck + bow tie -->
+    <path d="M124 70 l6 10 6-10z"/>
+    <path d="M118 80 l8-4 8 4-8 4z"/>
+    <path d="M134 80 l8-4 8 4-8 4z"/>
+    <!-- torso / peaked lapels -->
+    <path d="M116 84
+      l-18 16
+      c-8 20-10 50-8 86
+      h18
+      l8-70
+      8 86
+      h20
+      c2-36 0-66-8-86
+      l-16-16
+      z"/>
+    <!-- shirt V -->
+    <path d="M130 86 l-6 28 8 8 8-8-6-28z" opacity="0.55"/>
+    <!-- left arm -->
+    <path d="M100 100
+      c-18 10-28 28-26 50
+      c2 4 8 4 10 0
+      c0-16 8-30 18-38
+      z"/>
+    <!-- right arm slightly forward -->
+    <path d="M150 108
+      c16 8 30 8 40 0
+      c2 6 0 12-6 14
+      c-12 6-24 6-34 2
+      z"/>
+    <!-- legs -->
+    <path d="M108 186 v70 h12 v-70z"/>
+    <path d="M138 186 v70 h12 v-70z"/>
+    <path d="M104 254 h20 v8 h-22z"/>
+    <path d="M136 254 h20 v8 h-22z"/>
+
+    <!-- WOMAN, facing left, flapper -->
+    <!-- feather -->
+    <path d="M214 8
+      c8-10 22-16 32-8
+      c-2 10-8 18-18 26
+      c-6-4-10-8-14-18z"/>
+    <path d="M230 6 c8-4 16-4 22 0" stroke="#d4af37" stroke-width="0.9" fill="none"/>
+    <!-- bob + head profile facing left -->
+    <path d="M226 42
+      c-4-18 8-32 26-32
+      c12 0 20 10 20 22
+      c0 6-2 10-6 14
+      l2 6
+      c-2 6-8 10-16 10
+      c-10 0-18-6-22-12
+      c-4-4-5-6-4-8z"/>
+    <!-- neck -->
+    <path d="M236 70 c0 8 4 14 10 16 6-2 10-8 10-16 l-8-4z"/>
+    <!-- pearl strand -->
+    <circle cx="238" cy="88" r="2.3"/>
+    <circle cx="242" cy="96" r="2.3"/>
+    <circle cx="250" cy="102" r="2.4"/>
+    <circle cx="258" cy="96" r="2.3"/>
+    <circle cx="246" cy="110" r="2"/>
+    <circle cx="250" cy="118" r="2"/>
+    <circle cx="254" cy="126" r="1.8"/>
+    <!-- dress body -->
+    <path d="M228 86
+      c-8 14-12 32-8 48
+      c10 6 20 8 32 8
+      s22-2 32-8
+      c4-16 0-34-8-48
+      c-10-18-32-18-48 0z"/>
+    <!-- fringe skirt, fuller at hem -->
+    <path d="M218 132
+      c-10 20-18 48-12 96
+      c8 2 14-10 16-24
+      c3 20 6 44 8 64 h16
+      c2-20 6-44 10-64
+      c2 14 8 26 16 24
+      c6-48-2-76-12-96
+      c-10 6-28 6-42 0z"/>
+    <!-- fringe lines -->
+    <g stroke="#6a5016" stroke-width="0.8" opacity="0.65" fill="none">
+      <path d="M222 150 v40"/>
+      <path d="M230 146 v50"/>
+      <path d="M238 144 v54"/>
+      <path d="M246 142 v58"/>
+      <path d="M254 144 v54"/>
+      <path d="M262 146 v50"/>
+      <path d="M270 150 v40"/>
+    </g>
+    <!-- her left arm reaching toward him -->
+    <path d="M226 108
+      c-18 4-36 4-48-2
+      c-2 6 0 12 6 14
+      c14 6 30 6 44 2
+      z"/>
+    <!-- shoes -->
+    <path d="M230 226 h8 v12 l-12 4 v-8z"/>
+    <path d="M258 226 h8 v8 l-14 8 v-8z"/>
+  </g>
+</svg>
