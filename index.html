@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <title>Превью: Meerim &amp; Uluk — wedding invitation</title>
+  <meta name="description" content="Приглашение на свадьбу Мээрим и Улука. 25 декабря 2026, Lamirage, Rolling Meadows.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0a0a0c">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/fonts.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="preview-banner" data-i18n="previewBanner">Превью · Preview — дизайн ещё в работе, это не финальная версия</div>
+  <div class="topbar">
+    <button type="button" class="icon-btn" id="music-btn" aria-pressed="false" aria-label="Music">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M9 18V6l12-2v12"></path>
+        <circle cx="6" cy="18" r="3"></circle>
+        <circle cx="18" cy="16" r="3"></circle>
+      </svg>
+    </button>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button type="button" data-lang="kg" aria-pressed="false">KG</button>
+      <button type="button" data-lang="ru" aria-pressed="true">RU</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+
+  <audio id="bg-music" src="assets/music.mp3" loop preload="metadata"></audio>
+
+  <main class="page">
+    <header class="hero">
+      <div class="hero-frame">
+        <svg class="fan" viewBox="0 0 160 54" aria-hidden="true">
+          <g fill="none" stroke="currentColor" stroke-width="1">
+            <path d="M80 52 L12 18"/>
+            <path d="M80 52 L28 10"/>
+            <path d="M80 52 L46 6"/>
+            <path d="M80 52 L64 4"/>
+            <path d="M80 52 L80 3"/>
+            <path d="M80 52 L96 4"/>
+            <path d="M80 52 L114 6"/>
+            <path d="M80 52 L132 10"/>
+            <path d="M80 52 L148 18"/>
+            <path d="M16 20 Q80 -8 144 20" />
+          </g>
+        </svg>
+        <div class="monogram">M&amp;U</div>
+        <p class="kicker" data-i18n="kicker">Приглашение на свадьбу</p>
+        <h1 class="names">
+          <span class="name" data-i18n="name1">Мээрим</span>
+          <span class="amp">&amp;</span>
+          <span class="name" data-i18n="name2">Улук</span>
+        </h1>
+        <p class="hero-date" data-i18n="heroDate">Пятница, 25 декабря 2026 · 18:00</p>
+        <p class="hero-place" data-i18n="heroPlace">Lamirage · Rolling Meadows</p>
+      </div>
+      <div class="scroll-hint"><span data-i18n="scroll">Листайте вниз</span><span>↓</span></div>
+    </header>
+
+    <section id="invite" aria-labelledby="invite-title">
+      <svg class="ornament" viewBox="0 0 160 28" aria-hidden="true">
+        <g fill="none" stroke="currentColor" stroke-width="1.2">
+          <path d="M8 14 H62"/>
+          <path d="M98 14 H152"/>
+          <path d="M80 4 L86 14 L80 24 L74 14 Z"/>
+        </g>
+      </svg>
+      <h2 id="invite-title" class="section-title" data-i18n="inviteTitle">Мы женимся</h2>
+      <p class="lead" data-i18n="inviteLead">С радостью приглашаем вас разделить с нами этот вечер: свадьбу в стиле Великого Гэтсби, тёплый дасторкон и танец до поздней ночи.</p>
+    </section>
+
+    <section id="countdown" aria-labelledby="cd-title">
+      <h2 id="cd-title" class="section-title" data-i18n="cdTitle">До торжества</h2>
+      <div class="countdown" id="countdown-grid">
+        <div class="cd-cell"><span class="cd-num" id="cd-days">0</span><span class="cd-label" data-i18n="days">дней</span></div>
+        <div class="cd-cell"><span class="cd-num" id="cd-hours">0</span><span class="cd-label" data-i18n="hours">часов</span></div>
+        <div class="cd-cell"><span class="cd-num" id="cd-mins">0</span><span class="cd-label" data-i18n="mins">минут</span></div>
+        <div class="cd-cell"><span class="cd-num" id="cd-secs">0</span><span class="cd-label" data-i18n="secs">секунд</span></div>
+      </div>
+    </section>
+
+    <section id="details" aria-labelledby="details-title">
+      <h2 id="details-title" class="section-title" data-i18n="detailsTitle">Когда и где</h2>
+      <div class="details">
+        <article class="detail-card">
+          <h3 data-i18n="whenLabel">Дата и время</h3>
+          <p data-i18n="whenText">Пятница, 25 декабря 2026 года<br>Начало в 18:00 (Чикаго, CT)</p>
+          <a class="ghost" id="cal-link" href="#" data-i18n="addCalendar">Добавить в календарь</a>
+        </article>
+        <article class="detail-card">
+          <h3 data-i18n="whereLabel">Место</h3>
+          <p data-i18n="whereText">Lamirage<br>3223 W Algonquin Rd<br>Rolling Meadows, IL 60008</p>
+          <a class="map-btn" id="map-link" href="https://maps.google.com/?q=3223+W+Algonquin+Rd,+Rolling+Meadows,+IL+60008" target="_blank" rel="noopener" data-i18n="openMap">Открыть карту</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="program" aria-labelledby="program-title">
+      <h2 id="program-title" class="section-title" data-i18n="programTitle">Программа вечера</h2>
+      <ol class="program card">
+        <li><time>18:00</time><div><strong data-i18n="p1t">Встреча гостей</strong><span data-i18n="p1d">Начало торжества</span></div></li>
+        <li><time>18:30</time><div><strong data-i18n="p2t">Выход молодых</strong><span data-i18n="p2d">Поздравления и фото</span></div></li>
+        <li><time>19:00</time><div><strong data-i18n="p3t">Ужин</strong><span data-i18n="p3d">Праздничный дасторкон</span></div></li>
+        <li><time>21:00</time><div><strong data-i18n="p4t">Танцы</strong><span data-i18n="p4d">Вечер в стиле Гэтсби</span></div></li>
+      </ol>
+    </section>
+
+    <section id="dress" aria-labelledby="dress-title">
+      <h2 id="dress-title" class="section-title" data-i18n="dressTitle">Дресс-код</h2>
+      <div class="card dress">
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="background:#0a0a0c"></span>
+          <span class="swatch" style="background:#d4af37"></span>
+          <span class="swatch" style="background:#f3e3b0"></span>
+          <span class="swatch" style="background:#1f4a3c"></span>
+          <span class="swatch" style="background:#7a1f2b"></span>
+        </div>
+        <p data-i18n="dressText">Ретро 1920-х, стиль Великого Гэтсби. Чёрное, золото, жемчуг, пайетки, смокинг. Перья и перчатки приветствуются.</p>
+      </div>
+    </section>
+
+    <section id="rsvp" aria-labelledby="rsvp-title">
+      <h2 id="rsvp-title" class="section-title" data-i18n="rsvpTitle">Подтвердите присутствие</h2>
+      <p class="lead" data-i18n="rsvpLead">Ответ сохранится на этом устройстве. Затем одним нажатием отправите его в WhatsApp.</p>
+
+      <form id="rsvp-form" class="card" novalidate>
+        <label class="field">
+          <span class="field-label" data-i18n="nameLabel">Ваше имя</span>
+          <input type="text" name="name" required maxlength="80" autocomplete="name" data-i18n-placeholder="namePh" placeholder="Имя и фамилия">
+        </label>
+
+        <fieldset class="field" style="border:0;padding:0;margin:0">
+          <legend class="field-label" data-i18n="statusLabel">Сможете ли вы прийти?</legend>
+          <div class="choice-row">
+            <label class="choice"><input type="radio" name="status" value="yes" required> <span data-i18n="statusYes">Приду</span></label>
+            <label class="choice"><input type="radio" name="status" value="maybe"> <span data-i18n="statusMaybe">Возможно</span></label>
+            <label class="choice"><input type="radio" name="status" value="no"> <span data-i18n="statusNo">Не смогу</span></label>
+          </div>
+        </fieldset>
+
+        <label class="field" id="guests-field">
+          <span class="field-label" data-i18n="guestsLabel">Число гостей, включая вас</span>
+          <input type="number" name="guests" min="1" max="12" value="1">
+        </label>
+
+        <fieldset class="field diet" id="diet-field" style="border:0;padding:0;margin:0">
+          <legend class="field-label" data-i18n="dietLabel">Питание</legend>
+          <label><input type="checkbox" name="diet" value="halal"> <span data-i18n="dietHalal">Халяль</span></label>
+          <label><input type="checkbox" name="diet" value="veg"> <span data-i18n="dietVeg">Вегетарианское</span></label>
+          <label><input type="checkbox" name="diet" value="kids"> <span data-i18n="dietKids">Детское меню</span></label>
+        </fieldset>
+
+        <label class="field">
+          <span class="field-label" data-i18n="notesLabel">Аллергии или пожелание</span>
+          <textarea name="notes" maxlength="300" data-i18n-placeholder="notesPh" placeholder="Например, без орехов"></textarea>
+        </label>
+
+        <button type="submit" class="primary" data-i18n="submit">Отправить ответ</button>
+      </form>
+
+      <div class="success card" id="rsvp-success">
+        <h3 data-i18n="thanksTitle">Рахмат! Спасибо!</h3>
+        <p data-i18n="thanksText">Ответ сохранён. Нажмите кнопку, чтобы отправить его в WhatsApp.</p>
+        <div class="share-row">
+          <a class="share-btn wa" id="share-wa" href="#" target="_blank" rel="noopener" data-i18n="shareWa">Отправить в WhatsApp</a>
+          <button type="button" class="ghost" id="copy-msg" data-i18n="copyMsg">Скопировать текст</button>
+        </div>
+      </div>
+
+      <details class="host-panel card">
+        <summary data-i18n="hostSummary">Для организатора (демо на этом телефоне)</summary>
+        <p class="empty" id="rsvp-empty" data-i18n="hostEmpty">Пока нет ответов. Заполните форму выше — они появятся здесь.</p>
+        <ul id="rsvp-list"></ul>
+      </details>
+    </section>
+
+    <section id="qr" aria-labelledby="qr-title">
+      <h2 id="qr-title" class="section-title" data-i18n="qrTitle">QR-код приглашения</h2>
+      <div class="qr-wrap card">
+        <div id="qr-box"></div>
+        <p class="qr-note" data-i18n="qrNote">Пока страница открыта с компьютера, код ведёт на локальный файл. После публикации здесь будет ссылка для гостей.</p>
+      </div>
+    </section>
+
+    <footer>
+      <strong>312ai studio</strong>
+      <span data-i18n="footer">Электронное приглашение</span>
+    </footer>
+  </main>
+
+  <script src="assets/qrcode.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
